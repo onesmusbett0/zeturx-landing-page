@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="ZETURX is a gaming creator and streamer dropping gameplay, reviews, live sessions and creator collabs."
+    />
+    <title>ZETURX: Gaming Creator & Streamer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/sections.css" />
+  </head>
+  <body>
+    <div class="progress-bar" aria-hidden="true">
+      <span class="progress-bar__line"></span>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" aria-label="ZETURX home">
+          <span class="brand__main">ZETUR</span><span class="brand__accent">X</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#about" data-nav-link>About</a>
+          <a href="#content" data-nav-link>Content</a>
+          <a href="#schedule" data-nav-link>Schedule</a>
+          <a href="#work" data-nav-link>Work with me</a>
+        </nav>
+
+        <div class="site-header__actions">
+          <a class="pill-button pill-button--primary header-cta" href="#work">Work with me</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Open menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title">
+        <div class="mobile-menu__head">
+          <p id="mobile-menu-title" class="mobile-menu__title">Menu</p>
+          <button class="mobile-menu__close" type="button" aria-label="Close menu">×</button>
+        </div>
+        <nav class="mobile-menu__nav" aria-label="Mobile primary">
+          <a href="#about" data-menu-link>About</a>
+          <a href="#content" data-menu-link>Content</a>
+          <a href="#schedule" data-menu-link>Schedule</a>
+          <a href="#community" data-menu-link>Community</a>
+          <a href="#work" data-menu-link>Work with me</a>
+        </nav>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="container hero__frame">
+          <div class="hero__headline-wrap">
+            <h1 class="hero__title" id="hero-title" data-split="letters">
+              <span>GAME</span>
+              <span>ON</span>
+            </h1>
+            <span class="hero__slash hero__slash--main" aria-hidden="true"></span>
+            <span class="hero__slash hero__slash--sub" aria-hidden="true"></span>
+          </div>
+
+          <figure class="hero__portrait">
+            <img
+              src="char.png"
+              alt="ZETURX standing in a black hoodie with headphones at a creator setup"
+              width="1344"
+              height="768"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </figure>
+
+          <aside class="hero__card hero__card--left surface-card" data-reveal="up">
+            <p class="eyebrow">Not just a game.</p>
+            <p class="hero__card-title">BEYOND THE<br />SCREEN.</p>
+          </aside>
+
+          <aside class="hero__card hero__card--right" data-reveal="up" data-delay="120">
+            <h2>LET’S MAKE<br />SOME NOISE.</h2>
+            <p>Sponsorships. Collaborations.</p>
+            <a class="pill-button pill-button--primary" href="#work">Let’s talk.</a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="ticker" id="ticker" aria-label="Channel updates">
+        <div class="ticker__band">
+          <div class="ticker__track ticker__track--a">
+            <span>GAME ON</span>
+            <span>/</span>
+            <span>NEW VIDEO EVERY FRIDAY</span>
+            <span>/</span>
+            <span>LIVE SUNDAYS</span>
+            <span>/</span>
+            <span>1M+ VIEWS</span>
+            <span>/</span>
+            <span>GAME ON</span>
+            <span>/</span>
+            <span>NEW VIDEO EVERY FRIDAY</span>
+            <span>/</span>
+            <span>LIVE SUNDAYS</span>
+            <span>/</span>
+            <span>1M+ VIEWS</span>
+          </div>
+          <div class="ticker__track ticker__track--b" aria-hidden="true">
+            <span>GAME ON</span>
+            <span>/</span>
+            <span>NEW VIDEO EVERY FRIDAY</span>
+            <span>/</span>
+            <span>LIVE SUNDAYS</span>
+            <span>/</span>
+            <span>1M+ VIEWS</span>
+            <span>/</span>
+            <span>GAME ON</span>
+            <span>/</span>
+            <span>NEW VIDEO EVERY FRIDAY</span>
+            <span>/</span>
+            <span>LIVE SUNDAYS</span>
+            <span>/</span>
+            <span>1M+ VIEWS</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="about__grid">
+            <div class="about__media order-mobile-first" data-reveal="right">
+              <span class="slash-panel slash-panel--large" aria-hidden="true"></span>
+              <figure class="about__portrait" data-parallax="10">
+                <img
+                  src="https://images.pexels.com/photos/9072377/pexels-photo-9072377.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1400&w=1000"
+                  alt="ZETURX focused during a live gaming session"
+                  width="1000"
+                  height="1400"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+
+            <div class="about__copy" data-reveal="mask">
+              <p class="section-kicker">ABOUT</p>
+              <h2 class="section-title" id="about-title" data-split="words">
+                ABOUT <span class="text-green">THE</span> GRIND
+              </h2>
+              <p class="section-copy">
+                I chase clutch moments, loud lobbies and clean edits. I stream the wins,
+                post the misses and show the work behind the cut. If it feels raw, sharp
+                and worth replaying, it makes the channel.
+              </p>
+              <a class="pill-button pill-button--primary" href="#content">Watch my story</a>
+            </div>
+          </div>
+
+          <div class="about__stats">
+            <article class="stat-card surface-card" data-reveal="up" data-delay="0">
+              <p class="stat-card__label">Subscribers</p>
+              <p class="stat-card__value" data-count-to="1280000">0</p>
+            </article>
+            <article class="stat-card surface-card" data-reveal="up" data-delay="80">
+              <p class="stat-card__label">Streams</p>
+              <p class="stat-card__value" data-count-to="346">0</p>
+            </article>
+            <article class="stat-card surface-card" data-reveal="up" data-delay="160">
+              <p class="stat-card__label">Years online</p>
+              <p class="stat-card__value" data-count-to="7">0</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content section" id="content" aria-labelledby="content-title">
+        <div class="container">
+          <div class="section-head section-head--stack-mobile">
+            <div>
+              <p class="section-kicker">CONTENT</p>
+              <h2 class="section-title" id="content-title" data-split="words">
+                LATEST <span class="text-green">DROPS</span>
+              </h2>
+            </div>
+            <div class="filter-pills" role="toolbar" aria-label="Filter content">
+              <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-pill" type="button" data-filter="gameplay" aria-pressed="false">Gameplay</button>
+              <button class="filter-pill" type="button" data-filter="reviews" aria-pressed="false">Reviews</button>
+              <button class="filter-pill" type="button" data-filter="highlights" aria-pressed="false">Highlights</button>
+            </div>
+          </div>
+
+          <div class="play-cursor" aria-hidden="true">Play</div>
+          <div class="content-grid" id="contentGrid"></div>
+        </div>
+      </section>
+
+      <section class="schedule section" id="schedule" aria-labelledby="schedule-title">
+        <div class="container">
+          <div class="section-head section-head--schedule">
+            <div>
+              <p class="section-kicker">SCHEDULE</p>
+              <h2 class="section-title" id="schedule-title" data-split="words">
+                WEEKLY <span class="text-green">QUEUE</span>
+              </h2>
+            </div>
+            <div class="schedule__meta">
+              <div class="countdown-pill" aria-live="polite">
+                <span class="countdown-pill__label">Next stream in</span>
+                <span class="countdown-pill__digits">
+                  <span class="countdown-segment"><span class="countdown-value" data-unit="hours">02</span></span>
+                  <span class="countdown-separator">:</span>
+                  <span class="countdown-segment"><span class="countdown-value" data-unit="minutes">14</span></span>
+                  <span class="countdown-separator">:</span>
+                  <span class="countdown-segment"><span class="countdown-value" data-unit="seconds">09</span></span>
+                </span>
+                <span class="live-indicator" id="liveIndicator" hidden>
+                  <span class="live-indicator__dot"></span>
+                  LIVE
+                </span>
+              </div>
+              <div class="schedule__controls">
+                <p class="timezone-label" id="timezoneLabel">Times shown in EAT</p>
+                <button class="pill-button pill-button--ghost timezone-toggle" type="button" id="timezoneToggle">
+                  Show local time
+                </button>
+                <button class="pill-button pill-button--primary" type="button" id="calendarButton">
+                  Add to calendar
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="schedule-rail" id="scheduleRail" tabindex="0" aria-label="Weekly stream schedule"></div>
+        </div>
+      </section>
+
+      <section class="community section" id="community" aria-labelledby="community-title">
+        <div class="community__slash" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">COMMUNITY</p>
+              <h2 class="section-title" id="community-title" data-split="words">
+                SQUAD <span class="text-green">STATS</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="community__grid">
+            <article class="community-tile surface-card" data-reveal="scale" data-tilt>
+              <div class="community-tile__head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img"><path d="M21.8 7.2a2.97 2.97 0 0 0-2.1-2.1C17.8 4.5 12 4.5 12 4.5s-5.8 0-7.7.6A2.97 2.97 0 0 0 2.2 7.2 31.5 31.5 0 0 0 1.5 12c0 1.6.2 3.2.7 4.8a2.97 2.97 0 0 0 2.1 2.1c1.9.6 7.7.6 7.7.6s5.8 0 7.7-.6a2.97 2.97 0 0 0 2.1-2.1c.5-1.6.7-3.2.7-4.8s-.2-3.2-.7-4.8ZM10 15.5v-7l6 3.5-6 3.5Z" fill="currentColor"/></svg>
+                </span>
+                <p>YouTube</p>
+              </div>
+              <p class="community-tile__value" data-count-to="1280000">0</p>
+              <a class="pill-button pill-button--ghost follow-pill" href="#cta">Follow</a>
+            </article>
+
+            <article class="community-tile surface-card" data-reveal="scale" data-delay="70" data-tilt>
+              <div class="community-tile__head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img"><path d="M5 3 3 8v11h4v2h2l2-2h3l5-5V3H5Zm12 10-3 3h-3l-2 2v-2H6V5h11v8Zm-3-5h-2v4h2V8Zm-5 0H7v4h2V8Z" fill="currentColor"/></svg>
+                </span>
+                <p>Twitch</p>
+              </div>
+              <p class="community-tile__value" data-count-to="284000">0</p>
+              <a class="pill-button pill-button--ghost follow-pill" href="#cta">Follow</a>
+            </article>
+
+            <article class="community-tile surface-card" data-reveal="scale" data-delay="140" data-tilt>
+              <div class="community-tile__head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img"><path d="M20 4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12.5a2 2 0 0 0 .8 1.6l2.8 2.1 1.4-1.8-2-1.5V4h11v8.5H10V14h7.2l2.8 2.1V4Z" fill="currentColor"/></svg>
+                </span>
+                <p>Discord</p>
+              </div>
+              <p class="community-tile__value" data-count-to="46200">0</p>
+              <a class="pill-button pill-button--ghost follow-pill" href="#cta">Follow</a>
+            </article>
+
+            <article class="community-tile surface-card" data-reveal="scale" data-delay="210" data-tilt>
+              <div class="community-tile__head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" role="img"><path d="M16.6 5H7.4A4.4 4.4 0 0 0 3 9.4v5.2A4.4 4.4 0 0 0 7.4 19h9.2a4.4 4.4 0 0 0 4.4-4.4V9.4A4.4 4.4 0 0 0 16.6 5Zm-2.2 6.2c1.1.8 2.1 1.7 3 2.7-.9.1-2-.1-3-.7-1.2-.7-1.9-1.6-2.4-2.5-.5.9-1.2 1.8-2.4 2.5-1 .6-2.1.8-3 .7.9-1 1.9-1.9 3-2.7-.9-.6-1.7-1.1-2.7-1.6.9-.2 1.8-.3 2.8-.2.8.1 1.6.3 2.3.7.7-.4 1.5-.6 2.3-.7 1-.1 1.9 0 2.8.2-1 .5-1.8 1-2.7 1.6Z" fill="currentColor"/></svg>
+                </span>
+                <p>TikTok</p>
+              </div>
+              <p class="community-tile__value" data-count-to="637000">0</p>
+              <a class="pill-button pill-button--ghost follow-pill" href="#cta">Follow</a>
+            </article>
+          </div>
+
+          <div class="quotes-marquee" aria-label="Community comments">
+            <div class="quotes-row quotes-row--forward" id="quotesRowA"></div>
+            <div class="quotes-row quotes-row--reverse" id="quotesRowB"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section" id="work" aria-labelledby="work-title">
+        <div class="container">
+          <div class="work__hero">
+            <div class="work__headline">
+              <p class="section-kicker">WORK WITH ME</p>
+              <h2 class="section-title" id="work-title" data-split="words">
+                LET’S MAKE SOME <span class="text-green">NOISE</span>
+              </h2>
+              <p class="section-copy">
+                Built for launch weeks, product drops and creator-first campaigns that want
+                pace, personality and replay value.
+              </p>
+            </div>
+            <figure class="work__portrait" data-reveal="left" data-parallax="8">
+              <span class="slash-panel slash-panel--medium" aria-hidden="true"></span>
+              <img
+                src="https://images.pexels.com/photos/6963107/pexels-photo-6963107.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1400&w=1000"
+                alt="ZETURX seated at a gaming setup preparing branded content"
+                width="1000"
+                height="1400"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div class="packages-grid">
+            <article class="package-card surface-card" data-reveal="up">
+              <h3>Shoutout</h3>
+              <p class="package-card__price">from $350</p>
+              <ul>
+                <li>1 short-form mention</li>
+                <li>1 story/post slot</li>
+                <li>Creator-approved CTA</li>
+              </ul>
+            </article>
+            <article class="package-card package-card--featured surface-card" data-reveal="up" data-delay="80">
+              <h3>Integration</h3>
+              <p class="package-card__price">from $1,250</p>
+              <ul>
+                <li>Dedicated video segment</li>
+                <li>Live stream mention</li>
+                <li>Trackable link + recap</li>
+              </ul>
+            </article>
+            <article class="package-card surface-card" data-reveal="up" data-delay="160">
+              <h3>Campaign</h3>
+              <p class="package-card__price">from $3,800</p>
+              <ul>
+                <li>Multi-post rollout</li>
+                <li>Live + short-form bundle</li>
+                <li>Creative concept support</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="brand-row" aria-label="Brands I've worked with">
+            <span>PIXELFORGE</span>
+            <span>NOVA ARC</span>
+            <span>STRIKE MODE</span>
+            <span>VANTA</span>
+            <span>OVERDRIVE</span>
+          </div>
+
+          <div class="work__grid">
+            <form class="contact-form surface-card" id="contactForm" novalidate>
+              <div class="field-grid">
+                <label class="field">
+                  <input type="text" name="name" id="name" required minlength="2" placeholder=" " />
+                  <span class="field__label">Name</span>
+                  <span class="field__line"></span>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field">
+                  <input type="email" name="email" id="email" required placeholder=" " />
+                  <span class="field__label">Email</span>
+                  <span class="field__line"></span>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field">
+                  <input type="text" name="brand" id="brand" required minlength="2" placeholder=" " />
+                  <span class="field__label">Brand</span>
+                  <span class="field__line"></span>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field field--select">
+                  <select name="budget" id="budget" required>
+                    <option value="">Select budget</option>
+                    <option value="500-1000">$500–$1,000</option>
+                    <option value="1000-2500">$1,000–$2,500</option>
+                    <option value="2500-5000">$2,500–$5,000</option>
+                    <option value="5000+">$5,000+</option>
+                  </select>
+                  <span class="field__label">Budget</span>
+                  <span class="field__line"></span>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+                <label class="field field--full">
+                  <textarea name="message" id="message" required minlength="12" rows="5" placeholder=" "></textarea>
+                  <span class="field__label">Message</span>
+                  <span class="field__line"></span>
+                  <span class="field__error" aria-live="polite"></span>
+                </label>
+              </div>
+
+              <div class="contact-form__actions">
+                <button class="pill-button pill-button--primary submit-button" type="submit" id="submitButton">
+                  <span class="submit-button__label">Send request</span>
+                  <span class="submit-button__spinner" aria-hidden="true"></span>
+                  <svg class="submit-button__check" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12.5 10 17l9-10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <p class="contact-form__status" id="formStatus" aria-live="polite"></p>
+              </div>
+            </form>
+
+            <aside class="work__aside surface-card" data-reveal="up" data-delay="120">
+              <h3>Fast brief. Clean fit.</h3>
+              <p>
+                Send the angle, launch window and budget. I’ll map the format, tell you what
+                actually lands with the audience and come back with a sharp plan.
+              </p>
+              <ul class="work__checklist">
+                <li>Average reply window: 48 hours</li>
+                <li>Short-form, stream and integrated placements</li>
+                <li>Creator-safe scripting and revisions</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta section" id="cta" aria-labelledby="cta-title">
+        <div class="container cta__inner">
+          <h2 class="cta__title" id="cta-title" data-split="letters">GAME ON.</h2>
+          <form class="newsletter-form" id="newsletterForm">
+            <label class="sr-only" for="newsletterEmail">Email address</label>
+            <input id="newsletterEmail" name="newsletterEmail" type="email" placeholder="Your email" required />
+            <button class="pill-button pill-button--primary" type="submit">Join the squad</button>
+          </form>
+          <p class="newsletter-status" id="newsletterStatus" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <a class="brand" href="#top" aria-label="ZETURX home">
+            <span class="brand__main">ZETUR</span><span class="brand__accent">X</span>
+          </a>
+          <p>Clutch edits, live chaos and creator-first campaigns.</p>
+        </div>
+
+        <nav class="site-footer__nav" aria-label="Footer">
+          <a href="#about">About</a>
+          <a href="#content">Content</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#work">Work</a>
+        </nav>
+
+        <div class="site-footer__socials" aria-label="Social links">
+          <a href="#cta" aria-label="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M21.8 7.2a2.97 2.97 0 0 0-2.1-2.1C17.8 4.5 12 4.5 12 4.5s-5.8 0-7.7.6A2.97 2.97 0 0 0 2.2 7.2 31.5 31.5 0 0 0 1.5 12c0 1.6.2 3.2.7 4.8a2.97 2.97 0 0 0 2.1 2.1c1.9.6 7.7.6 7.7.6s5.8 0 7.7-.6a2.97 2.97 0 0 0 2.1-2.1c.5-1.6.7-3.2.7-4.8s-.2-3.2-.7-4.8ZM10 15.5v-7l6 3.5-6 3.5Z" fill="currentColor"/></svg>
+          </a>
+          <a href="#cta" aria-label="Twitch">
+            <svg viewBox="0 0 24 24"><path d="M5 3 3 8v11h4v2h2l2-2h3l5-5V3H5Zm12 10-3 3h-3l-2 2v-2H6V5h11v8Zm-3-5h-2v4h2V8Zm-5 0H7v4h2V8Z" fill="currentColor"/></svg>
+          </a>
+          <a href="#cta" aria-label="Discord">
+            <svg viewBox="0 0 24 24"><path d="M20 4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v12.5a2 2 0 0 0 .8 1.6l2.8 2.1 1.4-1.8-2-1.5V4h11v8.5H10V14h7.2l2.8 2.1V4Z" fill="currentColor"/></svg>
+          </a>
+          <a href="#cta" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M16 3c.4 1.8 1.5 3.2 3.4 4v2.8c-1.4 0-2.7-.4-3.9-1.1v5.3a5 5 0 1 1-5-5c.3 0 .7 0 1 .1v2.9a2.1 2.1 0 1 0 1.1 1.9V3H16Z" fill="currentColor"/></svg>
+          </a>
+        </div>
+
+        <div class="site-footer__meta">
+          <p>© <span id="year"></span> ZETURX. All rights reserved.</p>
+          <button class="back-to-top" id="backToTop" type="button">Back to top</button>
+        </div>
+      </div>
+    </footer>
+
+    <a class="mobile-sticky-cta pill-button pill-button--primary" href="#work">Work with me</a>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
